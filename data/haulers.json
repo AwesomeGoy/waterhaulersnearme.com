@@ -1,0 +1,42 @@
+{
+  "_schema_notes": "Add only haulers Donovan has confirmed by phone to the 'haulers' array, using the same fields as 'example_listing'. Then run: python3 build.py. Leave 'example_listing' in place; it always renders with the EXAMPLE LISTING badge.",
+  "fields": {
+    "id": "lowercase-hyphenated unique id",
+    "name": "Business name as confirmed by the hauler",
+    "counties_served": "Array of Arizona counties the hauler confirmed they deliver to",
+    "cities_served": "Array of cities/communities the hauler confirmed they deliver to",
+    "zips_served": "Array of 5-digit ZIP codes, if confirmed",
+    "phone": "Phone number as confirmed by the hauler, format (xxx) xxx-xxxx",
+    "website": "Hauler website URL or null",
+    "water_types": "Array from: Potable / Cistern, Pool & Spa, Construction / Dust, Livestock / Ag, Emergency / Fire",
+    "details_confirmed_by_phone": "Month YYYY when details were confirmed by phone, e.g. Dec 2026",
+    "phone_confirmed_date": "ISO date of phone confirmation, e.g. 2026-12-22, or null",
+    "permit_id": "County potable-water hauling permit id if matched to an official record, or null",
+    "notes": "Short plain-English note, or empty string"
+  },
+  "haulers": [],
+  "example_listing": {
+    "id": "example-desert-ridge-water-hauling",
+    "name": "Desert Ridge Water Hauling (Example)",
+    "counties_served": [
+      "Pinal",
+      "Maricopa"
+    ],
+    "cities_served": [
+      "Apache Junction",
+      "East Mesa"
+    ],
+    "zips_served": [],
+    "phone": "(480) 555-0199",
+    "website": null,
+    "water_types": [
+      "Potable / Cistern",
+      "Pool & Spa",
+      "Construction / Dust"
+    ],
+    "details_confirmed_by_phone": "Dec 2026",
+    "phone_confirmed_date": null,
+    "permit_id": null,
+    "notes": "Sample only. This is a fictional placeholder showing how a phone-confirmed listing will look."
+  }
+}

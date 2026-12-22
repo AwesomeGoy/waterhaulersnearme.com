@@ -1,0 +1,23 @@
+# Water Haulers Near Me
+
+> Water Haulers Near Me (https://waterhaulersnearme.com/) is a plain-English directory of Arizona businesses that deliver bulk water by truck to cisterns, storage tanks, pools, job sites, and ranches. Listings are added only after the hauler's details are confirmed by phone. The directory does not post unclaimed listings copied from other directories and does not list water utilities or bottled-water stores as haulers unless they actually deliver bulk water.
+
+Status (December 2026): no haulers are listed yet. Haulers are being signed up and confirmed by phone. The homepage shows one clearly labeled example listing, "Desert Ridge Water Hauling (Example)", which is fictional and uses the placeholder number (480) 555-0199.
+
+Starting areas: East Valley (Apache Junction and Mesa), Mohave County (Kingman and Golden Valley), Yavapai County (Prescott and the Verde Valley), and Coconino County (Flagstaff), expanding statewide.
+
+## Pages
+
+- [Home and water request form](https://waterhaulersnearme.com/): directory overview, sample listing, customer water request form, and Arizona bulk water FAQ.
+- [Haulers: Get Listed Free](https://waterhaulersnearme.com/get-listed.html): free listings, no pay-to-play; service area and water types confirmed by phone.
+- [Claim, Correct, or Remove a Listing](https://waterhaulersnearme.com/claim.html): haulers can claim, update, or remove a listing.
+- [Contact](https://waterhaulersnearme.com/contact.html): contact details and non-affiliation disclaimer.
+- [Privacy Policy](https://waterhaulersnearme.com/privacy.html): no tracking cookies, no selling phone numbers.
+
+## Contact
+
+- Email: hello@azbotsmith.com
+- Phone: (480) 270-4787
+- Location: Mesa, Maricopa County, Arizona
+
+Water Haulers Near Me is independent and not affiliated with any water hauler, water utility, county, or government agency.
