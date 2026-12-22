@@ -60,3 +60,8 @@ summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:32px}
 .areas{padding-left:1.2rem}
 .contact-list{list-style:none;padding:0}
 .contact-list li{margin:.35rem 0}
+.qr-row{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem}
+.qr-frame{flex:none;background:#FFFFFF;border:1px solid #94A3B8;border-radius:.6rem;padding:.75rem;line-height:0}
+.qr-frame img{display:block;width:180px;height:180px;max-width:100%}
+.qr-text{flex:1 1 260px;min-width:0}
+.qr-text p{margin:.3rem 0 .6rem}

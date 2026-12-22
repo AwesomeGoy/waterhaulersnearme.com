@@ -147,6 +147,18 @@ WEBSITE_LD = {"@context": "https://schema.org", "@type": "WebSite", "name": "Wat
 def write(name, s):
     open(os.path.join(HERE, name), "w", encoding="utf-8").write(s)
 
+QR_SECTION = """<section class="qr-share" aria-labelledby="qr-h">
+<h2 id="qr-h">Scan or share</h2>
+<div class="qr-row">
+<div class="qr-frame"><img src="assets/waterhaulersnearme-qr.svg" width="180" height="180" alt="QR code linking to waterhaulersnearme.com"></div>
+<div class="qr-text">
+<p>Point your phone camera at the code to open <a href="https://waterhaulersnearme.com/">waterhaulersnearme.com</a>, or share the link with anyone who needs bulk water delivered.</p>
+<p><a href="/assets/waterhaulersnearme-qr.png" download>Download print-ready QR code (PNG)</a></p>
+</div>
+</div>
+</section>
+"""
+
 if haulers:
     listing_intro = f"<p>{len(haulers)} phone-confirmed hauler{'s' if len(haulers) != 1 else ''} listed. The sample card below shows how each listing looks.</p>"
     real = "\n".join(card(h, False) for h in haulers)
@@ -220,7 +232,7 @@ index = head("index.html", "Water Haulers Near Me | Arizona Bulk Water Delivery 
 <p>Deliver bulk water in Arizona? Get a free listing with your real service area and water types, confirmed by phone so you don't get calls outside your route.</p>
 <div class="btn-row"><a class="btn btn-primary" href="get-listed.html">Get listed free</a> <a class="btn btn-secondary" href="{TEL}">Call {PHONE}</a></div>
 </section>
-</main>
+{QR_SECTION}</main>
 """ + FOOT
 write("index.html", index)
 
@@ -270,7 +282,7 @@ getlisted = head("get-listed.html", "Haulers: Get Listed Free | Water Haulers Ne
 <li>Email: <a href="mailto:{EMAIL}?subject=Hauler%20listing%20request">{EMAIL}</a></li>
 </ul>
 </section>
-</main>
+{QR_SECTION}</main>
 """ + FOOT
 write("get-listed.html", getlisted)
 
@@ -353,7 +365,7 @@ contact = head("contact.html", "Contact Water Haulers Near Me | Arizona Water De
 <h2 id="c3">Non-affiliation disclaimer</h2>
 <p>Water Haulers Near Me is an independent directory. It is not affiliated with, endorsed by, or operated by any water hauler, water utility, county, or government agency. Listing a business is not a recommendation or guarantee of its services. Always confirm price, availability, permits, and water type directly with the hauler.</p>
 </section>
-</main>
+{QR_SECTION}</main>
 """ + FOOT
 write("contact.html", contact)
 print("built; real haulers:", len(haulers))
