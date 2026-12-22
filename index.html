@@ -19,7 +19,7 @@
 <meta name="twitter:image" content="https://waterhaulersnearme.com/og-image.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Water Haulers Near Me", "url": "https://waterhaulersnearme.com/", "description": "Plain-English Arizona bulk water delivery directory built on phone-confirmed hauler listings.", "publisher": {"@type": "Organization", "name": "Water Haulers Near Me", "email": "hello@azbotsmith.com", "telephone": "+1-480-270-4787"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Water Haulers Near Me", "url": "https://waterhaulersnearme.com/", "description": "Plain-English Arizona bulk water delivery directory built on phone-confirmed hauler listings.", "publisher": {"@type": "Organization", "name": "Water Haulers Near Me", "email": "hello@waterhaulersnearme.com", "telephone": "+1-480-270-4787"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the difference between potable and non-potable hauled water?", "acceptedAnswer": {"@type": "Answer", "text": "Potable water is treated to drinking-water standards and is what you want for a home cistern or storage tank used for drinking and cooking. Non-potable water may be fine for dust control or construction, but not for drinking. Ask the hauler whether the water is potable and where it is filled."}}, {"@type": "Question", "name": "Do Arizona water haulers need a permit to deliver drinking water?", "acceptedAnswer": {"@type": "Answer", "text": "Hauled drinking water is regulated in Arizona, and county health or environmental departments commonly oversee potable water haulers. Ask any hauler for their permit details, and check with your county if you are unsure."}}, {"@type": "Question", "name": "How much water does a delivery truck carry?", "acceptedAnswer": {"@type": "Answer", "text": "It varies by company and truck. Ask the hauler for their load sizes in gallons, whether there is a minimum delivery, and how price changes with distance from the fill station."}}, {"@type": "Question", "name": "What should I check before the truck arrives?", "acceptedAnswer": {"@type": "Answer", "text": "Make sure the truck can safely reach your tank or pool: road and driveway conditions, gates, low wires, and how far the hose must run. Ask the hauler about hose length and access limits when you call."}}, {"@type": "Question", "name": "How are listings added to this site?", "acceptedAnswer": {"@type": "Answer", "text": "A hauler is listed only after we speak with them by phone and confirm their service area, phone number, and water types. We do not copy unclaimed listings from other directories, and water utilities or bottled-water stores are not listed as haulers unless they actually deliver bulk water by truck."}}]}</script>
 </head>
 <body>
@@ -45,7 +45,7 @@
 <h1>Arizona Bulk Water Haulers Near Me</h1>
 <p class="lead">Water Haulers Near Me is a plain-English directory of Arizona businesses that deliver bulk water by truck to cisterns, storage tanks, pools, job sites, and ranches. Every listing is confirmed by phone with the hauler first. We do not post unclaimed listings copied from other directories, and we do not list water utilities or bottled-water stores as haulers unless they actually deliver bulk water.</p>
 <p>We are starting with the East Valley (Apache Junction and Mesa), Mohave County (Kingman and Golden Valley), Yavapai County (Prescott and the Verde Valley), and Coconino County (Flagstaff), and expanding statewide.</p>
-<div class="btn-row"><a class="btn btn-primary" href="#request">Request water delivery</a> <a class="btn btn-secondary" href="get-listed.html">Haulers: Get Listed Free</a></div>
+<div class="btn-row"><a class="btn btn-primary" href="#request">Get notified when a hauler is available</a> <a class="btn btn-secondary" href="get-listed.html">Haulers: Get Listed Free</a></div>
 </div>
 </div>
 <main id="main" class="wrap">
@@ -61,7 +61,7 @@
 <p class="meta"><strong>Water types:</strong> <span class="badge">Potable / Cistern</span> <span class="badge">Pool &amp; Spa</span> <span class="badge">Construction / Dust</span></p>
 <p class="meta"><span class="badge badge-status">Details confirmed by phone: Dec 2026 (Example)</span></p>
 <p class="meta">Sample only. This is a fictional placeholder showing how a phone-confirmed listing will look.</p>
-<p class="btn-row"><a class="call" href="tel:+14805550199">Call (480) 555-0199</a></p>
+<p class="btn-row">Phone: (480) 555-0199</p>
 <p class="muted">Placeholder number, not a real hauler.</p>
 <p><a href="claim.html">Claim, correct, or remove this listing</a></p>
 </article>
@@ -76,15 +76,16 @@
 <input type="hidden" name="form_type" value="customer_water_request">
 <div class="hp" aria-hidden="true" style="display:none"><label for="req-gotcha">Leave this field empty</label><input id="req-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
 <p class="notice">We're signing up haulers in your area. We'll contact you when one is available.</p>
+<p class="notice">For a fire or emergency, call 911. This form is not monitored around the clock.</p>
 <div class="field"><label for="req-name">Name <span aria-hidden="true">*</span></label><input id="req-name" name="name" type="text" autocomplete="name" required></div>
 <div class="field"><label for="req-contact">Phone or Email <span aria-hidden="true">*</span></label><span class="hint" id="req-contact-hint">So we can reach you when a hauler is available.</span><input id="req-contact" name="contact" type="text" required></div>
 <div class="field"><label for="req-place">City / ZIP Code <span aria-hidden="true">*</span></label><span class="hint" id="req-place-hint">For example: Apache Junction or 85120.</span><input id="req-place" name="city_or_zip" type="text" autocomplete="postal-code" required></div>
-<div class="field"><label for="req-type">Water Type Needed <span aria-hidden="true">*</span></label><select id="req-type" name="water_type" required><option value="">Choose a water type</option><option>Potable / Cistern</option><option>Pool &amp; Spa</option><option>Construction / Dust</option><option>Livestock / Ag</option><option>Emergency / Fire</option><option>Not sure</option></select></div>
+<div class="field"><label for="req-type">Water Type Needed <span aria-hidden="true">*</span></label><select id="req-type" name="water_type" required><option value="">Choose a water type</option><option>Potable / Cistern</option><option>Pool &amp; Spa</option><option>Construction / Dust</option><option>Livestock / Ag</option><option>Not sure</option></select></div>
 <div class="field"><label for="req-notes">Approximate Gallons / Notes</label><span class="hint" id="req-notes-hint">For example: 2,500 gallon cistern, long gravel driveway.</span><textarea id="req-notes" name="gallons_notes"></textarea></div>
 <p class="hint">Fields marked * are required. Your details are used only to connect you with a participating hauler. See our <a href="privacy.html">privacy policy</a>.</p>
 <div><button class="btn btn-primary" type="submit">Send water request</button></div>
 <p class="form-status" role="status" aria-live="polite"></p>
-<p class="hint">Submissions go straight to <a href="mailto:hello@azbotsmith.com">hello@azbotsmith.com</a>. You can also call <a href="tel:+14802704787">(480) 270-4787</a>.</p>
+<p class="hint">Submissions go straight to <a href="mailto:hello@waterhaulersnearme.com">hello@waterhaulersnearme.com</a>. You can also call <a href="tel:+14802704787">(480) 270-4787</a>.</p>
 </form>
 </div>
 </section>
@@ -116,7 +117,7 @@
 <footer class="site-footer">
 <div class="wrap">
 <p><strong>Water Haulers Near Me</strong> is an independent directory run from Mesa, Maricopa County, Arizona. It is not affiliated with, endorsed by, or operated by any water hauler, water utility, county, or government agency.</p>
-<p>Contact: <a href="mailto:hello@azbotsmith.com">hello@azbotsmith.com</a> · <a href="tel:+14802704787">(480) 270-4787</a></p>
+<p>Contact: <a href="mailto:hello@waterhaulersnearme.com">hello@waterhaulersnearme.com</a> · <a href="tel:+14802704787">(480) 270-4787</a></p>
 <nav aria-label="Footer navigation">
 <ul>
 <li><a href="index.html">Home</a></li>

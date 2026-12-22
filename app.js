@@ -1,11 +1,11 @@
 /* Water Haulers Near Me: progressive form handling.
    Forms post to Formspree (action + data-form-endpoint). Without JavaScript the
    browser submits the form natively to Formspree. If no endpoint is set, the form
-   opens the visitor's email app with a pre-filled message to hello@azbotsmith.com.
+   opens the visitor's email app with a pre-filled message to hello@waterhaulersnearme.com.
    Nothing is ever reported as "sent" unless Formspree confirms it. */
 (function () {
   "use strict";
-  var TO = "hello@azbotsmith.com";
+  var TO = "hello@waterhaulersnearme.com";
   var SUCCESS = {
     "water-request": "Request received. We're signing up haulers in your area and will contact you when one is available.",
     "hauler-signup": "Received — we'll call or email you to confirm your service area and water types before listing.",

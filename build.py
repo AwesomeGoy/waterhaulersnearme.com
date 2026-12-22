@@ -5,7 +5,7 @@ Only listings inside "haulers" (phone-confirmed by Donovan) are rendered as real
 import html, json, os
 HERE = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://waterhaulersnearme.com/"
-EMAIL = "hello@azbotsmith.com"
+EMAIL = "hello@waterhaulersnearme.com"
 PHONE = "(480) 270-4787"
 TEL = "tel:+14802704787"
 E = html.escape
@@ -96,7 +96,11 @@ def card(h, is_example):
         out.append(f'<p class="meta"><span class="badge badge-status">{E(label)}</span></p>')
     if h.get("notes"):
         out.append(f'<p class="meta">{E(h["notes"])}</p>')
-    out.append(f'<p class="btn-row"><a class="call" href="{tel_href(h["phone"])}">Call {E(h["phone"])}</a></p>')
+    if is_example:
+        # Sample listing: show the placeholder number as plain text so nobody dials a fake number.
+        out.append(f'<p class="btn-row">Phone: {E(h["phone"])}</p>')
+    else:
+        out.append(f'<p class="btn-row"><a class="call" href="{tel_href(h["phone"])}">Call {E(h["phone"])}</a></p>')
     if is_example:
         out.append('<p class="muted">Placeholder number, not a real hauler.</p>')
     if h.get("website"):
@@ -110,7 +114,7 @@ def field(fid, label, control, hint=None, required=False):
     h = f'<span class="hint" id="{fid}-hint">{E(hint)}</span>' if hint else ""
     return f'<div class="field"><label for="{fid}">{E(label)}{req}</label>{h}{control}</div>'
 
-WATER_OPTS = ["Potable / Cistern", "Pool &amp; Spa", "Construction / Dust", "Livestock / Ag", "Emergency / Fire", "Not sure"]
+WATER_OPTS = ["Potable / Cistern", "Pool &amp; Spa", "Construction / Dust", "Livestock / Ag", "Not sure"]
 
 def water_select(fid, name):
     opts = '<option value="">Choose a water type</option>' + "".join(f"<option>{o}</option>" for o in WATER_OPTS)
@@ -156,6 +160,7 @@ req_form = f"""<form id="water-request" action="https://formspree.io/f/mzegkdzy"
 <input type="hidden" name="form_type" value="customer_water_request">
 <div class="hp" aria-hidden="true" style="display:none"><label for="req-gotcha">Leave this field empty</label><input id="req-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
 <p class="notice">We're signing up haulers in your area. We'll contact you when one is available.</p>
+<p class="notice">For a fire or emergency, call 911. This form is not monitored around the clock.</p>
 {field("req-name", "Name", '<input id="req-name" name="name" type="text" autocomplete="name" required>', required=True)}
 {field("req-contact", "Phone or Email", '<input id="req-contact" name="contact" type="text" required>', "So we can reach you when a hauler is available.", required=True)}
 {field("req-place", "City / ZIP Code", '<input id="req-place" name="city_or_zip" type="text" autocomplete="postal-code" required>', "For example: Apache Junction or 85120.", required=True)}
@@ -176,7 +181,7 @@ index = head("index.html", "Water Haulers Near Me | Arizona Bulk Water Delivery 
 <h1>Arizona Bulk Water Haulers Near Me</h1>
 <p class="lead">Water Haulers Near Me is a plain-English directory of Arizona businesses that deliver bulk water by truck to cisterns, storage tanks, pools, job sites, and ranches. Every listing is confirmed by phone with the hauler first. We do not post unclaimed listings copied from other directories, and we do not list water utilities or bottled-water stores as haulers unless they actually deliver bulk water.</p>
 <p>We are starting with the East Valley (Apache Junction and Mesa), Mohave County (Kingman and Golden Valley), Yavapai County (Prescott and the Verde Valley), and Coconino County (Flagstaff), and expanding statewide.</p>
-<div class="btn-row"><a class="btn btn-primary" href="#request">Request water delivery</a> <a class="btn btn-secondary" href="get-listed.html">Haulers: Get Listed Free</a></div>
+<div class="btn-row"><a class="btn btn-primary" href="#request">Get notified when a hauler is available</a> <a class="btn btn-secondary" href="get-listed.html">Haulers: Get Listed Free</a></div>
 </div>
 </div>
 <main id="main" class="wrap">
@@ -324,7 +329,7 @@ privacy = head("privacy.html", "Privacy Policy | Water Haulers Near Me",
 write("privacy.html", privacy)
 
 contact = head("contact.html", "Contact Water Haulers Near Me | Arizona Water Delivery",
-  "Contact Water Haulers Near Me by email at hello@azbotsmith.com or by phone at (480) 270-4787. Based in Mesa, Maricopa County, Arizona.",
+  f"Contact Water Haulers Near Me by email at {EMAIL} or by phone at (480) 270-4787. Based in Mesa, Maricopa County, Arizona.",
   [WEBSITE_LD]) + f"""
 <main id="main" class="wrap">
 <h1>Contact Water Haulers Near Me</h1>
