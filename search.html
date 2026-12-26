@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search | Water Haulers Near Me</title>
+<meta name="description" content="Search Water Haulers Near Me in one box: hauler listings, water types, service areas, and the directory pages.">
+<link rel="canonical" href="https://waterhaulersnearme.com/search.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Water Haulers Near Me">
+<meta property="og:title" content="Search | Water Haulers Near Me">
+<meta property="og:description" content="Search Water Haulers Near Me in one box: hauler listings, water types, service areas, and the directory pages.">
+<meta property="og:url" content="https://waterhaulersnearme.com/search.html">
+<meta property="og:image" content="https://waterhaulersnearme.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="search/search.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="index.html"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5C8.5 7 6 10.2 6 13.8a6 6 0 0 0 12 0C18 10.2 15.5 7 12 2.5z" fill="#0369A1"/></svg><span>Water Haulers Near Me</span></a>
+<nav class="site-nav" aria-label="Main navigation">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="search.html" aria-current="page">Search</a></li>
+<li><a href="get-listed.html">Haulers: Get Listed Free</a></li>
+<li><a href="claim.html">Claim / Correct / Remove</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="privacy.html">Privacy</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main id="main" class="wrap srch">
+<h1>Search</h1>
+<p>One box for hauler listings and the pages on this site. Every result links to the listing or section it came from.</p>
+<noscript><p class="notice">Search needs JavaScript. Without it, browse <a href="index.html#listings-h">hauler listings</a>, <a href="get-listed.html">get listed</a>, or <a href="contact.html">contact</a>.</p></noscript>
+
+<form class="s-form" id="s-form" role="search" action="search.html" method="get">
+<label for="q" class="s-label">Search by hauler, city, county, water type, or keyword</label>
+<div class="s-row">
+<input type="search" id="q" name="q" autocomplete="off" enterkeyhint="search" placeholder="For example: Apache Junction, cistern, or permit" aria-describedby="s-help">
+<button type="submit" class="btn btn-primary s-go">Search</button>
+<button type="button" class="btn btn-secondary s-clear" id="s-clear" hidden>Clear</button>
+</div>
+<p class="s-help" id="s-help">All words in the box must match. The search runs in your browser; nothing you type is sent to a server.</p>
+</form>
+
+<div class="s-examples">
+<span class="s-ex-label" id="s-ex-label">Try:</span>
+<ul aria-labelledby="s-ex-label" id="s-ex-list">
+<li><button type="button" data-q="Apache Junction">Apache Junction</button></li>
+<li><button type="button" data-q="cistern">cistern</button></li>
+<li><button type="button" data-q="pool">pool</button></li>
+<li><button type="button" data-q="permit">permit</button></li>
+</ul>
+</div>
+
+<div class="s-controls">
+<div class="s-pills" role="group" aria-label="Filter by category" id="s-pills"></div>
+<div class="s-sort">
+<label for="s-sort">Sort</label>
+<select id="s-sort"><option value="relevance">Relevance</option><option value="az">A–Z</option></select>
+</div>
+</div>
+
+<p class="s-status" id="s-status" role="status" aria-live="polite">Loading the records…</p>
+
+<section aria-labelledby="s-results-h">
+<h2 id="s-results-h" class="sr-only">Results</h2>
+<ol class="s-results" id="s-results"></ol>
+<p class="s-more-wrap"><button type="button" class="btn btn-secondary" id="s-more" hidden>Show more results</button></p>
+</section>
+
+<section class="s-about" aria-labelledby="s-about-h">
+<h2 id="s-about-h">What this search covers</h2>
+<ul id="s-coverage"></ul>
+<p>The example listing is a fictional sample, marked as an example on the home page. Real hauler listings appear only after the details are confirmed by phone.</p>
+</section>
+</main>
+
+<footer class="site-footer">
+<div class="wrap">
+<p><strong>Water Haulers Near Me</strong> is an independent directory run from Mesa, Maricopa County, Arizona. It is not affiliated with, endorsed by, or operated by any water hauler, water utility, county, or government agency.</p>
+<p>Contact: <a href="mailto:hello@waterhaulersnearme.com">hello@waterhaulersnearme.com</a> · <a href="tel:+14802704787">(480) 270-4787</a></p>
+<nav aria-label="Footer navigation">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="search.html" aria-current="page">Search</a></li>
+<li><a href="get-listed.html">Haulers: Get Listed Free</a></li>
+<li><a href="claim.html">Claim / Correct / Remove</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="privacy.html">Privacy</a></li>
+</ul>
+</nav>
+<p>Listing details come from the haulers themselves and are confirmed by phone before publishing. Always confirm price, availability, and water type directly with the hauler.</p>
+</div>
+</footer>
+<script src="search/search.js" defer></script>
+</body>
+</html>

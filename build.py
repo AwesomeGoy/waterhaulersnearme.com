@@ -15,7 +15,7 @@ data = json.load(open(os.path.join(HERE, "data", "haulers.json"), encoding="utf-
 haulers = data.get("haulers", [])
 example = data["example_listing"]
 
-NAV = [("index.html", "Home"), ("get-listed.html", "Haulers: Get Listed Free"),
+NAV = [("index.html", "Home"), ("search.html", "Search"), ("get-listed.html", "Haulers: Get Listed Free"),
        ("claim.html", "Claim / Correct / Remove"), ("contact.html", "Contact"), ("privacy.html", "Privacy")]
 
 LOGO = ('<svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
